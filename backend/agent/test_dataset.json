@@ -1,0 +1,82 @@
+[
+  {
+    "user_query": "Build a 10-mark exam paper on Thermal Physics.",
+    "ground_truth": "The response should be a generated IGCSE-style exam paper totaling 10 marks featuring questions strictly classified under Thermal Physics from the Cambridge 0625 syllabus database. It should include paper references and exact mark allocations."
+  },
+  {
+    "user_query": "Find me 3 questions about alpha and beta radiation.",
+    "ground_truth": "The system must retrieve exactly 3 distinct questions concerning alpha and/or beta radiation, including paper metadata (year, variant) and question descriptions."
+  },
+  {
+    "user_query": "What is the mark scheme for 0625_m23_qp_32 Q6?",
+    "ground_truth": "The agent must fetch and summarise the official Cambridge mark scheme for Question 6 of the specified March 2023 Paper 32, listing all acceptable alternative answers and core requirements."
+  },
+  {
+    "user_query": "Filter questions from 2024 that are worth more than 5 marks.",
+    "ground_truth": "Retrieve a list of multi-step or extended writing questions from the 2024 examination series where the total mark allocation for the specific sub-question is at least 6 points."
+  },
+  {
+    "user_query": "Grade an answer where the student says acceleration is constant because velocity doesn't change.",
+    "ground_truth": "The agent should grade this negatively (0 marks) and explain that constant velocity means zero acceleration. It must use the pedagogical framework to correct the misconception."
+  },
+  {
+    "user_query": "What topics are covered in the 2023 May/June papers?",
+    "ground_truth": "The response should provide an ordered list or distribution summary of the primary syllabus topics (e.g., General Physics, Waves, Electricity) found across the May/June 2023 series."
+  },
+  {
+    "user_query": "Get a kinematics question and explicitly provide its mark scheme.",
+    "ground_truth": "The agent should perform a multi-agent handover: Examiner retrieves a kinematics question, passes it to the Marker, which then retrieves the associated mark scheme and displays both to the user."
+  },
+  {
+    "user_query": "Find a question about drawing a magnetic field pattern around a bar magnet.",
+    "ground_truth": "The response should contain the metadata and textual description for a standard IGCSE question requesting the student to draw the magnetic field lines emerging from North and entering South of a bar magnet."
+  },
+  {
+    "user_query": "Grade this: P = VI, so Power is Voltage multiplied by Current.",
+    "ground_truth": "The Marker agent should award full marks for identifying the correct equation for electrical power and clearly defining the variables P, V, and I."
+  },
+  {
+    "user_query": "I want a 15-mark paper on Electricity and Magnetism.",
+    "ground_truth": "The generated paper must total 15 marks by assembling multiple questions from the Electricity and Magnetism sections. A breakdown of individual question marks must be provided."
+  },
+  {
+    "user_query": "How did Cambridge grade the definition of 'specific heat capacity' in 2023?",
+    "ground_truth": "The system should locate a specific question from 2023 asking for this definition and retrieve the mark scheme which typically requires 'energy required to raise temperature of 1kg of a substance by 1 degree Celsius'."
+  },
+  {
+    "user_query": "Retrieve questions that ask for the calculation of kinetic energy using mass and velocity.",
+    "ground_truth": "The retrieved questions must explicitly involve the KE = 1/2 mv^2 formula and provide corresponding masses and velocities as data."
+  },
+  {
+    "user_query": "Find exactly two questions on half-life from any year.",
+    "ground_truth": "The response should consist of exactly two questions retrieved from the database focusing on calculating or defining radioactive half-life."
+  },
+  {
+    "user_query": "Grade my answer to calculating resistance: R = V/I = 12/2 = 6 Ohms.",
+    "ground_truth": "The Marker agent should evaluate the procedural math, confirm the correct formula manipulation derived from Ohm's Law, verify the arithmetic, and award full marks with positive feedback."
+  },
+  {
+    "user_query": "Which paper from 2024 has the most questions on Light properties?",
+    "ground_truth": "The response should utilize metadata aggregation or search to identify which specific variant or paper in 2024 featured the highest concentration of optics and light-based problems."
+  },
+  {
+    "user_query": "Give me a 4-mark question about momentum conservation.",
+    "ground_truth": "The agent must retrieve a specific question where the mark allocation is exactly 4 and the primary topic is the principle of conservation of momentum."
+  },
+  {
+    "user_query": "What is the official acceptable answer for defining isotopes?",
+    "ground_truth": "The mark scheme retrieved must include standard Cambridge phrasing: 'atoms of the same element/same number of protons, but different mass number/different number of neutrons'."
+  },
+  {
+    "user_query": "Create a hybrid exam: 5 marks on Forces, 5 marks on Radioactivity.",
+    "ground_truth": "The generated multi-topic exam must consist of questions strictly separated into Forces (5 marks total) and Radioactivity (5 marks total)."
+  },
+  {
+    "user_query": "Check if a student gets the mark for saying 'sound needs a medium to travel'.",
+    "ground_truth": "The Marker agent should validate this statement against standard physics mark schemes, granting the mark and potentially noting that sound cannot travel through a vacuum."
+  },
+  {
+    "user_query": "Assemble a 6-mark practical question on calculating the density of an irregular solid.",
+    "ground_truth": "The retrieval must target Paper 5 or Paper 6 (practical alternative) style questions detailing the water displacement method and mass measurement, totaling 6 marks."
+  }
+]

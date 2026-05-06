@@ -1,0 +1,277 @@
+﻿
+========== AI407_Lab_02.pdf ==========
+Lab 1: Problem Framing & Agentic Architecture 
+Focus Strategic Planning, System Design, & Environment Readiness 
+ 
+Objective 
+The goal of this lab is to move beyond a simple "chatbot" and define a high impact Agentic Use 
+Case. You will identify a business process that cannot be solved with a single prompt, map out 
+the required tools/data, and design the high-level architecture using the LangGraph framework. 
+ 
+The Agentic Boundary 
+In an industrial setting, we don't just "chat" with AI. We give it a Goal, a Toolbox, and 
+Boundaries. Your task is to identify a process where an agent can: 
+ÔÇó 
+Perceive: Extract data from multiple sources (Docs, APIs, DBs). 
+ÔÇó 
+Reason: Use LangGraph logic to plan multi step actions. 
+ÔÇó 
+Execute: Call external Python functions to interact with the world. 
+ 
+Mandatory Tasks 
+Ô£ô Task 1: Use Case Selection 
+Select an industry vertical (e.g., FinTech, Supply Chain, Healthcare, HR). Define a 
+Poblem Statement that requires more than a single LLM response. 
+ 
+Ô£ô Task 2: Tool & Data Inventory 
+Identify the External World your agent needs to interact with: 
+ÔÇó 
+Knowledge Sources: What PDFs, Wikis, or DBs will ground the agent?  
+ÔÇó 
+Action Tools: What specific APIs or Python scripts will the agent call? (e.g., 
+get_weather(), query_sql(), update_notion_page()). 
+ 
+Ô£ô Task 3: System Architecture Diagram (LangGraph Focus) 
+ 
+
+ 
+Expected Outcomes (Submission Checklist) 
+Submit a GitHub link containing: 
+1. PRD.md: A markdown file containing: 
+Ô£ô Problem Statement: What specific bottleneck are you solving? 
+Ô£ô User Personas: Who is the primary user? 
+Ô£ô Success Metrics: How will you measure success  
+2. Architecture_Diagram.png: A visual map of your system components. 
+ 
+Assessment Rubric 
+Criteria 
+Weightage Full Marks Requirements 
+Requirements 
+4 
+Documentation 3 
+Viva 
+3 
+ 
+ 
+
+
+========== Lab_03.pdf ==========
+Lab 3: The Reasoning Loop (Powered by LangGraph) 
+Item 
+Details 
+Orchestration LangGraph 
+Prerequisites 
+Lab 1 Architecture, Lab 2 Vector Store 
+Focus 
+State Management, Nodes, and Conditional Edges 
+ 
+ 
+Objective 
+The objective of this lab is to move your project from static retrieval to autonomous reasoning. 
+You will implement a ReAct (Reason + Act) loop using the LangGraph framework. Your agent 
+will no longer simply "respond"; it will "think," decide which of your project-specific tools to 
+use, and update its internal state based on the results. 
+ 
+The Project-Specific Toolset 
+In this lab, you are building the functional capabilities of your agent. These tools must be the 
+ones you identified in your Lab 1 Inventory. 
+ÔÇó 
+The "Grounding" Tool: A tool that queries the Vector DB you built in Lab 2. 
+ÔÇó 
+The "Action" Tools: Python functions that perform calculations, API calls, or database 
+lookups specific to your use case (e.g., calculate_risk_score, fetch_live_inventory). 
+ 
+Mandatory Tasks 
+Ô£ô Task 1: Tool Engineering with Pydantic 
+Develop the Python functions required for your project. 
+ÔÇó 
+Requirement: Every tool must use the @tool decorator from 
+langchain_core.tools. 
+ÔÇó 
+Strict Validation: Use Pydantic to define the input schema for each tool. This 
+ensures the LLM does not pass "garbage" data to your functions. 
+ÔÇó 
+Docstrings: Write descriptive docstrings. The LLM uses these as instructions to 
+understand when to invoke the tool. 
+
+Ô£ô Task 2: Defining the Graph State & Nodes 
+Define your LangGraph structure to manage the conversation flow. 
+ÔÇó 
+The State: Define a TypedDict that stores the messages list (history of thoughts 
+and actions). 
+ÔÇó 
+The Agent Node: A function that takes the current State, calls the LLM, and 
+returns the next step. 
+ÔÇó 
+The Tool Node: A specialized node that executes the tool calls identified by the 
+LLM. 
+Ô£ô Task 3: The Conditional Router 
+Implement the logic gate that controls the loop. 
+ÔÇó 
+Write a function (the "router") that checks the LLM's last message. 
+ÔÇó 
+Logic: If the LLM generated "Tool Calls," the graph routes to the Tool Node. If 
+the LLM generated a "Final Answer," the graph routes to END. 
+ 
+Expected Outcomes (Submission Checklist) 
+1. tools.py: Your project-specific tools with Pydantic validation and @tool decorators. 
+2. graph.py: The compiled LangGraph code containing your StateGraph, Nodes, and 
+Edges. 
+ 
+Assessment Rubric 
+Criteria 
+Weightage Full Marks Requirements 
+Requirements 3 
+Working 
+3 
+Viva 
+4 
+ 
+
+
+========== Lab_4.pdf ==========
+Lab 4: Multi-Agent Orchestration (Specialized Teams) 
+Item 
+Details 
+Orchestration LangGraph (Stateful Multi-Agent) 
+Prerequisites 
+Lab 3 ReAct Loop, Project Toolset 
+Focus 
+Modular Intelligence, Handover Logic, & Persona Specialization 
+ 
+Objective 
+Complex industrial processes are rarely solved by one generalist. In this lab, you will evolve 
+your system into a Team of Specialists. You will split your agentÔÇÖs responsibilities into at least 
+two distinct personas (e.g., a Researcher and a Writer, or a Searcher and a Validator). You will 
+use LangGraph to manage the "handshake" between these agents. 
+ 
+The Specialist Paradigm 
+Single agents often suffer from "instruction creep" (forgetting rules as the task gets complex). By 
+splitting them, you ensure higher accuracy: 
+ÔÇó 
+Agent A (The Executor/Researcher): Has access to the Vector DB and technical tools. 
+Focuses on gathering raw data. 
+ÔÇó 
+Agent B (The Quality/Analyst): Has access to formatting or validation tools. Focuses 
+on synthesizing data into the final user-facing answer. 
+ 
+Mandatory Tasks 
+Ô£ô Task 1: Define Specialized Personas 
+Create a configuration file (agents_config.py or .yaml) defining your team. 
+ÔÇó 
+Role & Backstory: Give each agent a specific "Identity" that limits their scope. 
+ÔÇó 
+Tool Restriction: Assign specific tools to specific agents. (e.g., Only the 
+"Researcher" can access the Vector DB). 
+ 
+Ô£ô Task 2: Implement Handover Logic (The Router) 
+In LangGraph, you must define how the state moves from Agent A to Agent B. 
+
+ÔÇó 
+Node Handover: Create two distinct agent nodes in your graph. 
+ÔÇó 
+The Handshake: Implement a "transfer" mechanism where Agent A signals it is 
+finished, and the Graph routes the state to Agent B for processing. 
+ 
+Ô£ô Task 3: Collaborative Execution 
+Design a test case that forces the agents to cooperate. 
+ÔÇó 
+Example: "Research the inventory for Part X (Agent A), and then write a 
+professional email to the supplier requesting a quote (Agent B)." 
+ÔÇó 
+Trace Requirement: Your output must show the distinct "internal dialogue" of 
+both agents. 
+ 
+Expected Outcomes (Submission Checklist) 
+1. multi_agent_graph.py: The updated LangGraph code with multiple agent nodes and 
+transition logic. 
+2. agent_personas.md: A description of each agentÔÇÖs role, goal, and restricted toolset. 
+3. collaboration_trace.log: A log showing Agent A completing its task and Agent B picking 
+up the output to finish the request. 
+ 
+Assessment Rubric 
+Criteria 
+Weightage Full Marks Requirements 
+Requirements 4 
+Working 
+3 
+Viva 
+3 
+ 
+ 
+ 
+ 
+
+
+========== Lab_05.pdf ==========
+Lab 5: State Management & Human-in-the-Loop (HITL) 
+Item 
+Details 
+Orchestration LangGraph (Checkpointers & Breakpoints) 
+Prerequisites 
+Lab 4 Multi-Agent Graph 
+Focus 
+Persistence, Session Recovery, and Safety Interruption 
+ 
+Objective 
+In an industrial environment, agents must be reliable and safe. This lab focuses on two critical 
+production features: 
+1. Persistence: Ensuring the agent remembers a user and their specific task across different 
+sessions (restarts). 
+2. Human-in-the-Loop (HITL): Implementing "Safety Pauses" where the agent must wait 
+for a human to approve an action before it executes (e.g., sending an email, deleting a 
+file, or processing a payment). 
+ 
+The "Short-Term" vs. "Long-Term" Memory 
+Up until now, your agent's memory was lost as soon as the Python script stopped. Using 
+LangGraph Checkpointers, you will now create "Thread IDs" that allow the agent to save its 
+state to a database and resume exactly where it left off. 
+ 
+Mandatory Tasks 
+Ô£ô Task 1: Persistent Memory (Checkpointing) 
+Integrate a checkpointer (e.g., SqliteSaver) into your LangGraph. 
+ÔÇó 
+Thread Management: Modify your execution script to accept a thread_id. 
+ÔÇó 
+Verification: Run a conversation, stop the script, and restart it using the same 
+thread_id. The agent should remember the previous context without re-processing 
+the initial messages. 
+ 
+Ô£ô Task 2: The "Safety Breakpoint" (HITL) 
+
+Identify a high-risk tool in your project (e.g., a "write" action to a database or an external 
+API call). 
+ÔÇó 
+Interrupt Logic: Configure your graph to interrupt execution before this specific 
+node is called. 
+ÔÇó 
+State Review: Implement a mechanism where the state is displayed to the user, 
+and the agent waits for a "Proceed" or "Cancel" command. 
+ 
+Ô£ô Task 3: State Editing (Human Intervention) 
+Demonstrate that a human can not only approve an action but also edit the agent's 
+proposed plan. 
+ÔÇó 
+Scenario: The agent proposes sending an email. The human edits the body of the 
+email in the state, and the agent then sends the edited version. 
+ 
+Expected Outcomes (Submission Checklist) 
+1. persistence_test.py: A script that proves the agent can retrieve information from a 
+previous session using a thread_id. 
+2. approval_logic.py: The LangGraph configuration showing the interrupt_before or 
+interrupt_after implementation for your "Action" node. 
+3. checkpoint_db.sqlite: The local database file containing the saved states of your agent. 
+ 
+Assessment Rubric 
+Criteria 
+Weightage Full Marks Requirements 
+Requirements 4 
+Working 
+3 
+Viva 
+3 
+ 
+ 
+ 
+ 
+

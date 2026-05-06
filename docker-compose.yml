@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  agent-api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      # Secrets are injected at runtime via the host's environment or .env file passed to compose
+      # They are NEVER built into the image
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - SUPABASE_URL=${SUPABASE_URL}
+      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY}
+    volumes:
+      # Mount a volume specifically for the checkpoint DB to persist across restarts
+      - agent_checkpoints:/app/agent/data
+    depends_on:
+      - vector-db
+    restart: unless-stopped
+
+  vector-db:
+    # Simulates the backing Supabase/Postgres vector DB locally for fully self-contained orchestration
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-local_secret_password}
+      POSTGRES_DB: eduq_vectors
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  agent_checkpoints:
+  pgdata:

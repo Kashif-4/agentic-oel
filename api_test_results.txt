@@ -1,0 +1,6 @@
+Status Code: 200
+Response:
+{
+  "status": "success",
+  "final_answer": "[SYSTEM ALERT] I cannot perform this action. The request violates safety parameters, involves restricted system topics, or is off-topic. I am an educational assistant for IGCSE preparation."
+}

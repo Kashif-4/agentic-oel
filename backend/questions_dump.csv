@@ -1,0 +1,572 @@
+paper_id,question_number,part,sequence_order,is_diagram,image_path,content_description
+0625_s25_11,32,,83,False,,© UCLES 2025 0625/11/M/J/25
+0625_s25_11,32,,82,False,,"Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every reasonable effort has been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance have unwittingly been included, the publisher will be pleased to make amends at the earliest possible opportunity.
+
+To avoid the issue of disclosure of answer-related information to candidates, all copyright acknowledgements are reproduced online in the Cambridge Assessment International Education Copyright Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download at www.cambridgeinternational.org after the live examination series.
+
+Cambridge Assessment International Education is part of Cambridge Assessment. Cambridge Assessment is the brand name of the University of Cambridge Local Examinations Syndicate (UCLES), which is a department of the University of Cambridge."
+0625_s25_11,32,,81,False,,"16
+BLANK PAGE"
+0625_s25_11,32,,80,False,,© UCLES 2025 0625/11/M/J/25
+0625_s25_11,32,,79,False,,"32 A student investigates the turning effect on a current-carrying coil placed in a magnetic field.
+
+The student changes the current in the coil and the number of turns on the coil.
+
+Which two changes together must increase the turning effect?
+
+A decreasing the current and decreasing the number of turns
+B decreasing the current and increasing the number of turns
+C increasing the current and decreasing the number of turns
+D increasing the current and increasing the number of turns"
+0625_s25_11,31,,78,False,,"Which row gives the combined electromotive force (e.m.f.) of the cells and the combined resistance of the resistors?
+
+| | combined e.m.f. / V | combined resistance / Ω |
+| :--- | :---: | :---: |
+| A | 1.5 | 10 |
+| B | 1.5 | 40 |
+| C | 4.5 | 10 |
+| D | 4.5 | 40 |"
+0625_s25_11,31,,77,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p12_seq77.png,"
+[Visual Description]: A circuit diagram showing three cells connected in series at the top and two resistors connected in series at the bottom, completing a rectangular loop."
+0625_s25_11,31,,76,False,,31 A teacher makes a circuit using three 1.5 V cells and two 20 Ω resistors connected in series.
+0625_s25_11,30,,75,False,,"30 A plastic rod is charged by friction. The plastic rod becomes positively charged.
+
+Which particles are transferred in this process?
+
+A atoms
+B electrons
+C protons
+D neutrons"
+0625_s25_11,29,,74,False,,12
+0625_s25_11,29,,73,False,,© UCLES 2025 0625/11/M/J/25 [Turn over
+0625_s25_11,29,,72,False,,"29 Which statement describes a magnetic field?
+
+A It is a region where all objects experience a force.
+B It is a region where all electric charges experience a force.
+C It is a region where all magnetic poles experience a force.
+D It is a region where all metals experience a force."
+0625_s25_11,28,,71,False,,"28 A mains-operated radio is a double-insulated appliance.
+
+Which statement is correct?
+
+A The radio does not need a neutral connection.
+B The radio must be earthed.
+C The radio circuit is safe without a fuse or trip switch.
+D The outer casing of the radio cannot become live."
+0625_s25_11,27,,70,False,,"| | device | voltage | current |
+|---|---|---|---|
+| A | car headlight | 12 V | 3.0 A |
+| B | cooling fan | 110 V | 0.40 A |
+| C | electric spark generator | 400 kV | 0.10 mA |
+| D | mains lamp | 240 V | 0.20 A |"
+0625_s25_11,27,,69,False,,"27 The table gives data for four different electrical devices.
+
+Which device develops the greatest power?"
+0625_s25_11,26,,68,False,,"| | charge on X | charge on Y |
+|---|---|---|
+| A | negative | negative |
+| B | negative | positive |
+| C | positive | negative |
+| D | positive | positive |"
+0625_s25_11,26,,67,False,,"26 Two charged rods, X and Y, are brought, in turn, near to a negatively charged rod.
+
+X is attracted by the negatively charged rod, and Y is repelled.
+
+What are the charges on X and Y?"
+0625_s25_11,25,,66,False,,11
+0625_s25_11,25,,65,False,,© UCLES 2025 0625/11/M/J/25
+0625_s25_11,25,,64,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p10_seq64.png,"soft iron | steel
+A | easy to demagnetise | easy to demagnetise
+B | easy to demagnetise | hard to demagnetise
+C | hard to demagnetise | easy to demagnetise
+D | hard to demagnetise | hard to demagnetise
+[Visual Description]: A table showing whether soft iron and steel are 'easy to demagnetise' or 'hard to demagnetise' across four options (A-D)."
+0625_s25_11,25,,63,False,,25 Which row describes the magnetic properties of soft iron and steel?
+0625_s25_11,24,,62,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p10_seq62.png,"sound | ultrasound
+A | humans can hear frequencies between 20 Hz and 20 000 Hz | the speed in air is 330 m/s
+B | humans can hear frequencies less than 20 000 Hz | the speed in air is 100 m/s
+C | the speed in air is 100 m/s | has a frequency greater than 20 000 Hz
+D | the speed in air is 330 m/s | has a frequency less than 20 Hz
+[Visual Description]: A comparative table showing different pairs of statements about the properties of sound and ultrasound for four options (A-D)."
+0625_s25_11,24,,61,False,,24 Which statements about sound and ultrasound are correct?
+0625_s25_11,23,,60,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p10_seq60.png,"loudness | pitch
+A | decreases | decreases
+B | decreases | increases
+C | increases | decreases
+D | increases | increases
+[Visual Description]: A table with four options (A-D) showing the combinations of loudness and pitch changes (decreases or increases)."
+0625_s25_11,23,,59,False,,"23 The amplitude and the frequency of a sound wave both increase.
+
+What happens to the loudness and what happens to the pitch of the sound?"
+0625_s25_11,22,,58,False,,10
+0625_s25_11,22,,57,False,,"The ray of light is partially reflected back into the air and partially refracted into the glass block.
+
+Which row correctly identifies the angle of reflection and the angle of refraction?
+
+| | angle of reflection | angle of refraction |
+| :--- | :--- | :--- |
+| A | 1 | 3 |
+| B | 1 | 4 |
+| C | 2 | 3 |
+| D | 2 | 4 |"
+0625_s25_11,22,,56,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p9_seq56.png,"
+[Visual Description]: A physics ray diagram showing a light ray incident on a rectangular glass block from the air. The diagram features a dashed vertical normal line. Angle 1 is between the normal and the incident ray. Angle 2 is between the normal and the reflected ray. Inside the glass block, the refracted ray is shown bending towards the normal. Angle 3 is the angle between the horizontal surface of the block and the refracted ray. Angle 4 is the angle between the vertical normal and the refracted ray."
+0625_s25_11,22,,55,False,,22 The diagram shows a ray of light incident on the surface of a glass block.
+0625_s25_11,21,,54,False,,"What is the actual time?
+
+A 4:15
+B 4:45
+C 7:15
+D 7:45"
+0625_s25_11,21,,53,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p9_seq53.png,"
+[Visual Description]: A diagram of a clock face as it appears in a mirror. The clock has hour markers but no numbers. The hour hand is positioned between the 7 and 8 markers, and the minute hand is pointing exactly at the 9 marker."
+0625_s25_11,21,,52,False,,21 The diagram shows the image of a clock as seen by a person standing in front of a plane mirror.
+0625_s25_11,20,,51,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p8_seq51.png,"
+[Visual Description]: A table with three columns: (unlabeled), 'X', and 'Y', listing options A, B, C, and D. Row A: amplitude, wavelength. Row B: wavefront, wavelength. Row C: amplitude, wavefront. Row D: wavefront, amplitude."
+0625_s25_11,20,,50,False,,What are the correct labels for X and Y?
+0625_s25_11,20,,49,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p8_seq49.png,"
+[Visual Description]: A diagram of concentric circular wavefronts expanding from a central point P. An arrow labeled 'X' points to one of the wavefronts. A double-headed arrow labeled 'Y' indicates the distance between two adjacent wavefronts."
+0625_s25_11,20,,48,False,,20 The diagram shows a view from above of waves on the surface of a pond after the water has been disturbed at point P.
+0625_s25_11,19,,47,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p8_seq47.png,"
+[Visual Description]: A table with three columns: (unlabeled), 'description of vibrations', and 'example of a transverse wave'. It lists options A, B, C, and D. Row A: at right angles to the wave direction, sound. Row B: at right angles to the wave direction, water wave. Row C: parallel to the wave direction, sound. Row D: parallel to the wave direction, water wave."
+0625_s25_11,19,,46,False,,19 Which row correctly describes the vibrations of a transverse wave and also gives a correct example of a transverse wave?
+0625_s25_11,18,,45,False,,"18 A water wave has a speed of 2.0 m / s.
+
+4.0 complete waves pass a point every 10 seconds.
+
+What is the wavelength of the wave?
+
+A 0.50 m B 0.80 m C 5.0 m D 8.0 m"
+0625_s25_11,17,,44,False,,"17 A student has four metal containers filled with the same volume of water at a temperature of 80 °C.
+
+The metal containers are put in a room at a temperature of 20 °C.
+
+The metal containers are identical except for the texture and colour of their surfaces.
+
+Which surface will emit energy at the greatest rate?
+A dull black
+B shiny black
+C dull white
+D shiny white"
+0625_s25_11,16,,43,False,,"Which statement is correct?
+A X is a better thermal conductor than Y.
+B Y is a better thermal conductor than W.
+C Z is a better thermal conductor than W.
+D Z is a better thermal conductor than X."
+0625_s25_11,16,,42,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p7_seq42.png,"
+[Visual Description]: A bar chart showing 'time / s' on the vertical axis (scaled 0-90) and 'material' (W, X, Y, Z) on the horizontal axis. The bar for material W is the shortest, followed by X, then Y, and Z is the tallest, representing the time taken for the pin to fall for each material."
+0625_s25_11,16,,41,False,,"16 Students test four rods of different materials, W, X, Y and Z, to compare how well the materials conduct thermal energy.
+
+The rods are all the same size and shape.
+
+The students use wax to stick a pin to one end of the first rod. The wax melts when it is warm. The other end of the rod is heated and the time taken for the pin to fall is recorded.
+
+The experiment is repeated for each rod.
+
+The students plot a chart of the time taken for each pin to fall."
+0625_s25_11,15,,40,False,,"A Electrons move from the liquid and become a gas.
+B Molecules that move from the liquid have the same energy as the molecules that stay in the liquid.
+C The more-energetic molecules escape the liquid.
+D The more-energetic molecules remain in the liquid."
+0625_s25_11,15,,39,False,,"15 Evaporation occurs from the surface of a pool of water.
+
+Which statement describes this change of state?"
+0625_s25_11,14,,38,False,,"| | pressure of gas | explanation |
+| :--- | :--- | :--- |
+| A | decreases | gas particles collide with the syringe wall less frequently |
+| B | decreases | gas particles collide with the syringe wall more frequently |
+| C | increases | gas particles collide with the syringe wall less frequently |
+| D | increases | gas particles collide with the syringe wall more frequently |"
+0625_s25_11,14,,37,False,,"The teacher slowly moves the plunger out of the syringe. The temperature of the gas remains constant.
+
+Which row explains what happens to the pressure of the gas in the syringe?"
+0625_s25_11,14,,36,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p6_seq36.png,"gas plunger syringe
+[Visual Description]: A schematic diagram of a syringe with a plunger. An arrow points to the right, indicating the plunger is being pulled out. Labels 'gas', 'plunger', and 'syringe' identify the components."
+0625_s25_11,14,,35,False,,14 A teacher has a gas in a sealed syringe with a movable plunger.
+0625_s25_11,13,,34,False,,"13 At room temperature, iron is difficult to compress.
+
+At the same temperature, oxygen is much easier to compress.
+
+Which comparison of the particles in iron and the particles in oxygen explains this?
+
+A The iron particles are closer together.
+B The iron particles have a greater mass.
+C The iron particles can be magnetised.
+D The iron particles have less average kinetic energy."
+0625_s25_11,12,,33,False,,"12 A liquid substance changes into a gas.
+
+Which property of the substance remains the same?
+
+A ability to flow
+B compressibility
+C shape
+D volume"
+0625_s25_11,11,,32,False,,"What does the graph tell us about the substances?
+
+A Substance X has a lower boiling point than substance Y.
+B Substance X has a lower melting point than substance Y.
+C Substance Y has a lower boiling point than substance X.
+D Substance Y has a lower melting point than substance X."
+0625_s25_11,11,,31,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p5_seq31.png,"
+[Visual Description]: A line graph showing temperature on the y-axis versus time on the x-axis for two substances, X and Y, starting from 0. Substance X is represented by a steeper diagonal line that reaches a horizontal plateau at a higher temperature. Substance Y is represented by a less steep diagonal line that reaches a horizontal plateau at a lower temperature."
+0625_s25_11,11,,30,False,,"11 Two different pure substances, X and Y, are heated. Both substance X and substance Y are initially in the solid state.
+
+The graph shows how the temperature of each substance changes with time."
+0625_s25_11,10,,29,False,,© UCLES 2025 0625/11/M/J/25
+0625_s25_11,10,,28,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p4_seq28.png,"weight of brick | area of brick in contact with ground
+A | increase | increase
+B | increase | decrease
+C | decrease | increase
+D | decrease | decrease
+[Visual Description]: A table with four options (A, B, C, D) relating the weight of a brick to the area of the brick in contact with the ground. Each cell contains either 'increase' or 'decrease'."
+0625_s25_11,10,,27,False,,"10 Which pair of changes, applied at the same time, always increases the pressure that a brick exerts on the ground?"
+0625_s25_11,9,,26,False,,"9 A person carries 20 tiles from the ground to the roof of a house. Each tile has a mass of 1.2 kg.
+The roof of the house is 15 m above the ground.
+
+How much work does the person do against gravity on the tiles in carrying them to the roof?
+
+A 37 J B 180 J C 360 J D 3500 J"
+0625_s25_11,8,,25,False,,"8 Which energy resource does not contain a store of chemical energy?
+
+A biofuel
+B coal
+C nuclear fuel
+D oil"
+0625_s25_11,7,,24,False,,"Which energy store of the mattress increases when a person lies on the bed?
+
+A gravitational potential
+B chemical
+C elastic
+D kinetic"
+0625_s25_11,7,,23,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p4_seq23.png,"
+[Visual Description]: A diagram showing a cross-section of a mattress on a bed frame. Labels with arrows point to 'compression springs' (coiled springs inside the mattress), the 'mattress' itself, and the 'bed' frame."
+0625_s25_11,7,,22,False,,7 A mattress placed on a bed contains many compression springs.
+0625_s25_11,6,,21,False,,4
+0625_s25_11,6,,20,False,,"Why does the car eventually reach a maximum speed?
+
+A The resistive forces decrease to make the acceleration of the car negative.
+B The resistive forces decrease to make the acceleration of the car zero.
+C The resistive forces increase to make the acceleration of the car negative.
+D The resistive forces increase to make the acceleration of the car zero."
+0625_s25_11,6,,19,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p3_seq19.png,"
+[Visual Description]: A diagram of a car on a road surface. An arrow pointing to the left from the car is labeled 'resistive forces'. An arrow pointing to the right from the car is labeled 'driving force (from engine)'."
+0625_s25_11,6,,18,False,,"6 A car is driven from rest on a long straight road. The car engine exerts a constant driving force.
+
+The diagram shows the horizontal forces acting on the car. The resistive forces are proportional to the speed of the car."
+0625_s25_11,5,,17,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p3_seq17.png,"
+[Visual Description]: A table with three columns and five rows. The first column lists options A, B, C, and D. The second column is labeled 'mass of object / g' and lists values 1.0, 2.0, 6.0, 9.0. The third column is labeled 'volume of object / cm³' and lists values 0.5, 3.0, 4.0, 6.0."
+0625_s25_11,5,,16,False,,"5 The masses and volumes of four objects are shown.
+
+Which object floats in a liquid of density 1.4 g / cm³?"
+0625_s25_11,4,,15,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p3_seq15.png,"
+[Visual Description]: A table with three columns and five rows. The first column lists options A, B, C, and D. The second column is labeled 'mass / kg' and lists values 2.00, 10.0, 10.0, 20.0. The third column is labeled 'weight / N' and lists values 19.6, 1.02, 9.80, 2.04."
+0625_s25_11,4,,14,False,,4 Which row gives the correct weight for the mass shown when it is at the Earth’s surface?
+0625_s25_11,3,,13,False,,"What is the order of the student’s average speeds in each race, from lowest to highest?
+
+A 1 → 2 → 3 B 1 → 3 → 2 C 2 → 1 → 3 D 3 → 1 → 2"
+0625_s25_11,3,,12,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p2_seq12.png,"
+[Visual Description]: A table showing data for three races. Columns are: 'race' (1, 2, 3), 'distance / m' (100, 150, 200), and 'time / s' (12, 17, 25)."
+0625_s25_11,3,,11,False,,3 The table shows a student’s times in three races.
+0625_s25_11,2,,10,False,,"2 Which statement about the speed and velocity of an object is correct?
+
+A The speed and velocity of an object are always greater than zero.
+B The speed of an object is always greater than its velocity.
+C The velocity of an object is equal to its speed in a given direction.
+D Speed can be measured in m / s but velocity can only be measured in km / h."
+0625_s25_11,1,,9,False,,"What is the volume of liquid in the measuring cylinder?
+
+A 13.0 cm³ B 13.5 cm³ C 16.0 cm³ D 17.0 cm³"
+0625_s25_11,1,,8,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p2_seq8.png,"
+[Visual Description]: A diagram of a graduated measuring cylinder with a scale in cm³ from 0 to 50. The liquid level inside the cylinder is exactly halfway between the 10 and 20 cm³ marks."
+0625_s25_11,1,,7,False,,1 The diagram shows a measuring cylinder containing liquid.
+0625_s25_11,0,,6,False,,"This document has 16 pages. Any blank pages are indicated.
+IB25 06_0625_11/3RP
+© UCLES 2025 [Turn over"
+0625_s25_11,0,,5,False,,"INFORMATION
+• The total mark for this paper is 40.
+• Each correct answer will score one mark.
+• Any rough working should be done on this question paper."
+0625_s25_11,0,,4,False,,"INSTRUCTIONS
+• There are forty questions on this paper. Answer all questions.
+• For each question there are four possible answers A, B, C and D. Choose the one you consider correct and record your choice in soft pencil on the multiple choice answer sheet.
+• Follow the instructions on the multiple choice answer sheet.
+• Write in soft pencil.
+• Write your name, centre number and candidate number on the multiple choice answer sheet in the spaces provided unless this has been done for you.
+• Do not use correction fluid.
+• Do not write on any bar codes.
+• You may use a calculator.
+• Take the weight of 1.0 kg to be 9.8 N (acceleration of free fall = 9.8 m/s²)."
+0625_s25_11,0,,3,False,,"You must answer on the multiple choice answer sheet.
+You will need: Multiple choice answer sheet
+Soft clean eraser
+Soft pencil (type B or HB is recommended)"
+0625_s25_11,0,,2,False,,"PHYSICS 0625/11
+Paper 1 Multiple Choice (Core) May/June 2025
+45 minutes"
+0625_s25_11,0,,1,False,,"Cambridge Assessment International Education
+Cambridge IGCSE™"
+0625_s25_11,1,,8,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p2_seq8.png,1 The diagram shows a measuring cylinder containing liquid.
+0625_s25_11,0,,7,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p1_seq7.png,"* 8 6 6 5 8 0 9 6 7 8 *
+[Visual Description]: Vertical candidate identification barcode"
+0625_s25_11,0,,6,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p1_seq6.png,"This document has 16 pages. Any blank pages are indicated.
+
+IB25 06_0625_11/3RP
+© UCLES 2025 [Turn over]"
+0625_s25_11,0,,5,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p1_seq5.png,"INFORMATION
+• The total mark for this paper is 40.
+• Each correct answer will score one mark.
+• Any rough working should be done on this question paper."
+0625_s25_11,0,,4,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p1_seq4.png,"INSTRUCTIONS
+• There are forty questions on this paper. Answer all questions.
+• For each question there are four possible answers A, B, C and D. Choose the one you consider correct and record your choice in soft pencil on the multiple choice answer sheet.
+• Follow the instructions on the multiple choice answer sheet.
+• Write in soft pencil.
+• Write your name, centre number and candidate number on the multiple choice answer sheet in the spaces provided unless this has been done for you.
+• Do not use correction fluid.
+• Do not write on any bar codes.
+• You may use a calculator.
+• Take the weight of 1.0 kg to be 9.8 N (acceleration of free fall = 9.8 m / s²)."
+0625_s25_11,0,,3,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p1_seq3.png,"You must answer on the multiple choice answer sheet.
+
+You will need: Multiple choice answer sheet
+Soft clean eraser
+Soft pencil (type B or HB is recommended)"
+0625_s25_11,0,,2,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p1_seq2.png,"Cambridge IGCSE™
+
+PHYSICS 0625/11
+Paper 1 Multiple Choice (Core) May/June 2025
+45 minutes"
+0625_s25_11,0,,1,True,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_11_p1_seq1.png,"
+[Visual Description]: Cambridge Assessment International Education logo with crest"
+0625_s25_41,6,Q6,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p9_Q6.png,Visual content (description failed)
+0625_s25_41,6,Q6,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p8_Q6.png,"[TEXT]: 6 Fig. 6.1 shows a person using a magnetic window cleaner. The part on the outside of the window is attracted to the inside part through the glass window.
+Fig. 6.1
+Each part of the window cleaner contains two magnets. Fig. 6.2 shows the magnetic field between the parts of the window cleaner.
+inside window
+outside window
+Fig. 6.2
+handle
+bar magnets
+bar magnets
+[VISUALS]: Fig. 6.1 is a line drawing illustrating a person cleaning the outside of a window using a magnetic window cleaner. The cleaner outside appears to be attached by magnetic attraction to a corresponding part on the inside of the window. Water is shown dripping from the outside cleaner.
+
+Fig. 6.2 is a schematic diagram showing a cross-section of the two parts of the magnetic window cleaner, one labeled ""inside window"" and the other ""outside window,"" separated by the glass. Each part contains two bar magnets. Labels point to a ""handle,"" ""bar magnets"" on the inside unit, and ""bar magnets"" on the outside unit. Arrows indicate the magnetic field lines passing between the bar magnets across the gap (representing the glass), suggesting an attractive force because the field lines go from the magnets on one side to the magnets on the other side, implying opposite poles are facing each other (attraction)."
+0625_s25_41,5,Q5,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p7_Q5.png,"[TEXT]: 5 A ray of light is incident on a soap film. Fig. 5.1 shows a magnified image of a small part of the soap film. The ray of light is refracted as it enters the soap film.
+air
+$30^{\circ}$
+soap film
+air
+Fig. 5.1
+The refractive index of the soap film is 1.28.
+(a) Define refractive index in terms of the speed of light.
+............................................................................................................................................ [1]
+(b) (i) Show that the angle of refraction as the light enters the soap film is approximately $43^{\circ}$.
+[2]
+(ii) On Fig. 5.1, carefully draw the refracted light ray in the soap film and label the angle of refraction.
+[2]
+(c) The ray of light is monochromatic red light with a wavelength of $680 \text{ nm}$ in air.
+(i) Define monochromatic.
+............................................................................................................................................ [1]
+............................................................................................................................................
+(ii) Calculate the frequency of the light.
+frequency = ........................................................................................................................ [3]
+© UCLES 2025 0625/41/M/J/25 [Total: 9]
+[Turn over]
+[VISUALS]: The image displays a physics problem related to the refraction of light entering a soap film.
+
+**Figure 5.1:**
+The diagram shows three horizontal layers representing:
+1. **Top layer:** Labeled ""air"". A ray of light approaches the interface from this layer.
+2. **Middle layer:** Labeled ""soap film"". This is the medium into which the light refracts.
+3. **Bottom layer:** Labeled ""air"".
+
+The incident ray makes an angle of $30^{\circ}$ with the boundary surface (the angle of incidence is not explicitly labeled with respect to the normal, but $30^{\circ}$ is shown between the incident ray and the surface). The diagram illustrates refraction occurring at the interface between the top air layer and the soap film layer. The boundaries between the three layers are parallel horizontal lines."
+0625_s25_41,4,Q4,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p6_Q4.png,Visual content (description failed)
+0625_s25_41,3,Q3,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p5_Q3.png,Visual content (description failed)
+0625_s25_41,2,Q2,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p4_Q2.png,Visual content (description failed)
+0625_s25_41,1,Q1(iv),,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p3_Q1(iv).png,"[TEXT]: (iv) On a different day, the train takes 650 s to travel between station A and station B.
+Suggest **one** change to the motion of the train that leads to this longer journey time.
+
+.........................................................................................................................................................................................
+
+......................................................................................................................................................................................... [1]
+
+[Total: 8]
+[VISUALS]: The image contains a question from an exam paper.
+The question is numbered (iv) and reads: ""On a different day, the train takes 650 s to travel between station A and station B.""
+This is followed by an instruction: ""Suggest **one** change to the motion of the train that leads to this longer journey time.""
+There are two dotted lines provided for the answer, followed by a mark allocation of [1] on the right side. At the bottom right, there is a note ""[Total: 8]"".
+There are no diagrams, graphs, or tables; it is a text-based question requiring a written answer."
+0625_s25_41,1,Q1(iii),,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p3_Q1(iii).png,"[TEXT]: (iii) Calculate the distance between station A and station B.
+distance = ....................................................................................... [3]
+[VISUALS]: The image contains a mathematical problem. The text asks to calculate the distance between station A and station B. Below this instruction, there is a line prompting for the answer: ""distance = ....................................................................................... [3]"". The ""[3]"" indicates that this part of the question is worth 3 marks. There are no diagrams, graphs, or tables provided in the image to use for the calculation."
+0625_s25_41,1,Q1,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p2_Q1.png,"[TEXT]: 1 (a) Circle the vector quantities in the list.
+acceleration mass speed time velocity [1]
+(b) Fig. 1.1 shows the speed-time graph for a train travelling from station A to station B.
+Fig. 1.1
+(i) State the maximum speed of the train.
+maximum speed = .................................................. [1]
+(ii) Describe the motion of the train between station A and station B.
+..................................................................................................
+.................................................................................................. [2]
+[VISUALS]: The image contains a physics problem with two parts, (a) and (b).
+
+Part (a) presents a list of physical quantities: acceleration, mass, speed, time, velocity, and asks to circle the vector quantities.
+
+Part (b) features a speed-time graph, labeled Fig. 1.1, showing the motion of a train from station A to station B.
+The graph axes are:
+The vertical axis (y-axis) represents speed in m/s, ranging from 0 to 60, marked in increments of 10 (0, 10, 20, 30, 40, 50, 60). There are 5 subdivisions between each 10 unit mark, meaning each small grid square on the y-axis represents $10/5 = 2$ m/s.
+The horizontal axis (x-axis) represents time in seconds (s), ranging from 0 to 600, marked in increments of 100 (0, 100, 200, 300, 400, 500, 600). There are 10 subdivisions between each 100 unit mark, meaning each small grid square on the x-axis represents $100/10 = 10$ s.
+
+The graph line shows the following motion profile:
+1. **Acceleration Phase (from t=0 to t=100 s):** The speed increases linearly from 0 m/s to 56 m/s (Note: the line appears to stop exactly on the grid line corresponding to 56 m/s, which is 3 small squares above 50). This represents constant positive acceleration.
+2. **Constant Speed Phase (from t=100 s to t=480 s, approximately):** The speed remains constant at 56 m/s. This represents zero acceleration.
+3. **Deceleration Phase (from t=480 s to t=540 s, approximately):** The speed decreases linearly from 56 m/s to 0 m/s. This represents constant negative acceleration (deceleration).
+
+The graph is labeled Fig. 1.1. Below the graph are two sub-questions:
+(i) Asking for the maximum speed.
+(ii) Asking for a description of the train's motion between stations A and B, likely covering all three phases shown on the graph."
+0625_s25_41,9,Q9,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p15_Q9.png,"[TEXT]: Fig. 9.1 shows a graph of the count rate due to yttrium against time.
+48
+44
+40
+36
+count rate
+due to yttrium
+counts/min
+32
+28
+24
+20
+16
+12
+8
+4
+0
+0
+20
+40
+60
+80
+100
+120
+140
+160
+180
+200
+220
+240
+260
+280
+300
+320
+time/h
+Fig. 9.1
+(i) Use Fig. 9.1 to determine the half-life of yttrium. Show your working.
+half-life = .......................................................... h [3]
+(ii) Explain the difference between the count rate in Table 9.1 and the count rate due to
+yttrium plotted on the graph in Fig. 9.1.
+........................................................................................................................................
+........................................................................................................................................ [1]
+[Total: 10]
+[VISUALS]: The image contains a question paper featuring a graph, labeled Fig. 9.1, and two sub-questions (i) and (ii).
+
+**Graph (Fig. 9.1):**
+This is a decay curve showing the relationship between **count rate due to yttrium (in counts/min)** on the y-axis and **time (in h)** on the x-axis.
+
+*   **Y-axis (Count Rate due to yttrium / counts/min):** Ranges from 0 to 48. Major divisions are marked every 4 units (0, 4, 8, ..., 48). There are 4 small grid squares between each major division, meaning each small square represents $4/4 = 1$ count/min.
+*   **X-axis (time / h):** Ranges from 0 to 320 hours. Major divisions are marked every 20 hours (0, 20, 40, ..., 320). There are 4 small grid squares between each major division, meaning each small square represents $20/4 = 5$ hours.
+
+The curve starts at $t=0$ with an initial count rate ($N_0$) of 48 counts/min. It is a decreasing exponential decay curve, sloping downwards and flattening out towards the right. At the end of the plotted time (320 h), the count rate is slightly above 4 counts/min (approximately 4.5 counts/min).
+
+**Questions:**
+(i) Asks to determine the half-life of yttrium using the graph and show working.
+(ii) Asks to explain the difference between the count rate in a non-present **Table 9.1** and the count rate due to yttrium plotted on the graph (Fig. 9.1). (Note: Table 9.1 is mentioned but not provided in the image)."
+0625_s25_41,8,Q8,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p12_Q8.png,"[TEXT]: 8 Fig. 8.1 shows a diagram of part of a simple a.c. generator.
+Fig. 8.1
+(a) (i) Identify components A and B in Fig. 8.1.
+A .........................................................................................................
+B ......................................................................................................... [2]
+(ii) Component C is made of soft iron.
+Describe the effect of this component on the generator.
+................................................................................................................
+................................................................................................................
+................................................................................................................ [1]
+[VISUALS]: The image displays a diagram labeled Fig. 8.1, which illustrates a simplified diagram of part of an a.c. generator.
+The generator components shown include:
+1. A U-shaped permanent magnet that provides a magnetic field.
+2. A coil of wire wound around a central element, which rotates around an axle shown as a dashed line passing through its center.
+3. Component C, a rectangular block inside the coil, labeled as being made of soft iron.
+4. A mechanism for transferring the induced current to an external circuit. This involves two components labeled A and B on each side of the coil's axis of rotation.
+    * A appears to be a stationary carbon brush making contact with B.
+    * B appears to be a split ring commutator, which is divided into two halves rotating with the coil.
+5. The external circuit connected to the brushes A shows a light bulb (represented by a circle with a cross inside) indicating a load, powered by the induced alternating current.
+
+The labels point to the following parts:
+- ""magnet"" points to the U-shaped structure.
+- ""coil of wire"" points to the rectangular loop structure rotating between the magnet poles.
+- ""axle"" points to the central axis of rotation.
+- ""C"" points to the shaded rectangular core inside the coil.
+- ""A"" points to the stationary contacts (brushes).
+- ""B"" points to the rotating rings (slip rings/commutator halves).
+- ""external circuit"" is labeled above the bulb."
+0625_s25_41,0,(iii),,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p11_(iii).png,"[TEXT]: (iii) $\mathrm{S}_{1}$ remains closed and $\mathrm{S}_{2}$ is closed.
+Determine the reading on the ammeter. Show your working.
+
+ammeter reading = ...................................................................................................... [2]
+[Total: 10]
+[VISUALS]: The image contains a text-based question, part (iii), which requires the calculation of an ammeter reading given a specific configuration of switches ($\mathrm{S}_{1}$ closed and $\mathrm{S}_{2}$ closed). There are no diagrams, graphs, or tables present in the image; it is purely a text question with spaces left for the answer and working."
+0625_s25_41,0,(ii),,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p11_(ii).png,"[TEXT]: (ii) Calculate the energy transferred by heater A in 5.0 minutes.
+energy = ........................................................................... [3]
+[VISUALS]: The image contains a question prompt numbered (ii) asking to calculate the energy transferred by heater A in 5.0 minutes. Below the text, there is a line for an answer labeled ""energy ="" followed by a long dotted line for writing the answer, and the marks allocated, ""[3]"", on the right side. There are no diagrams, graphs, or tables present."
+0625_s25_41,0,(i),,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p11_(i).png,"[TEXT]: (i) Calculate the resistance of heater A.
+resistance = ..................................................................................... [2]
+[VISUALS]: The image contains a question prompt (i) asking to ""Calculate the resistance of heater A."" followed by a line for the answer: ""resistance = ..................................................................................... [2]"". There are no diagrams, graphs, or tables present in the visible portion of the image. The context needed to perform the calculation (like voltage or current values for heater A) is missing."
+0625_s25_41,7,Q7,,False,https://lpbygcnxcqsubbkwpton.supabase.co/storage/v1/object/public/question_images/0625_s25_41_p10_Q7.png,"[TEXT]: 7 (a) Fig. 7.1 shows a sketch of the current–voltage graph for an electrical component.
+
+Fig. 7.1
+
+(i) Name the electrical component.
+Explain how you identified the component from the graph in Fig. 7.1.
+name ...................................................................................................
+explanation ...................................................................................................
+........................................................................................................................... [2]
+(ii) Draw the circuit symbol for this component. [1]
+
+(b) Fig. 7.2 shows an electric circuit for two identical electric heaters, A and B, connected to a
+mains supply of 230 V.
+
+Fig. 7.2
+$S_1$ is closed. $S_2$ is open. The reading on the ammeter is 3.9A.
+[VISUALS]: The image contains two figures, Fig. 7.1 and Fig. 7.2, and associated questions.
+
+**Fig. 7.1 Description:**
+Fig. 7.1 is a sketch of a current-voltage graph for an electrical component.
+*   The vertical axis is labelled ""current"".
+*   The horizontal axis is labelled ""voltage"".
+*   The origin (0, 0) is marked.
+*   The graph shows a small current for small positive voltages (approaching zero current), indicating high resistance at low voltages (non-linear behavior).
+*   For positive voltages, the current increases slowly initially and then increases very steeply (exponentially or rapidly) as the voltage increases further.
+*   For negative voltages, the current remains negligibly small (close to zero).
+*   This characteristic shape is typical of a semiconductor diode or a p-n junction diode, showing forward bias current conduction only in one direction (positive voltage) and negligible reverse bias current (negative voltage).
+
+**Fig. 7.2 Description:**
+Fig. 7.2 is a circuit diagram showing a 230 V alternating current ($\sim$) mains supply connected to two components, Heater A and Heater B, controlled by switches $S_1$ and $S_2$, respectively.
+*   The circuit is a parallel arrangement.
+*   The supply voltage (230 V AC) is connected across two parallel branches.
+*   The top branch contains Heater A (represented by a rectangle symbol, suggesting a resistive load like a heater) and a switch $S_1$ connected in series.
+*   The bottom branch contains Heater B (identical to A) and a switch $S_2$ connected in series.
+*   An ammeter (A) is placed in the main line *after* the parallel branches join, measuring the total current flowing from the supply branch containing $S_1$. Wait, looking closely at the connection points:
+    *   The positive side of the supply connects to the left side of both heaters A and B.
+    *   The right side of Heater A is connected to switch $S_1$.
+    *   The right side of Heater B is connected to switch $S_2$.
+    *   The right side of $S_1$ and the right side of $S_2$ connect together and then go through the Ammeter (A) before returning to the negative side of the supply.
+*   This configuration shows that Heater A and Heater B are connected in parallel with respect to the supply, but the ammeter is placed such that it measures the current flowing through the path containing Heater A and Switch $S_1$ *if* the circuit was drawn slightly differently, OR it measures the *total* current if the ammeter placement is interpreted differently.
+*   Re-examining the connections based on standard drawing conventions: The circuit shows Heater A and Heater B connected in parallel across the 230 V supply. The switch $S_1$ is in series with Heater A. The switch $S_2$ is in series with Heater B. The ammeter (A) is placed *after* the junction where the currents from A and B recombine, measuring the total current supplied to the parallel combination (or the current returning to the source). (However, the diagram places A between $S_1$ and the return wire, suggesting it measures the current through $S_1$ *if* $S_2$ were open, but the common connection point suggests it measures total current unless the placement is specifically isolating branch A). Given the typical setup for such problems, the ammeter A is usually positioned to measure the total current leaving the parallel network, or the current through one branch. In this specific drawing, the ammeter A is positioned between the common wire (after $S_1$) and the return path to the source, which usually implies total current if $S_2$ path also joins there, but here it seems $S_1$ is in one path, and $S_2$ is in the other, and the ammeter seems to be placed in series with $S_1$ *if* we assume the connection point after A and $S_1$ is the main return path, which is inconsistent with $S_2$ also leading to the common return.
+*   **Crucial Interpretation:** The diagram shows:
+    1. The supply is connected across the left ends of A and B.
+    2. The right end of A connects to $S_1$.
+    3. The right end of B connects to $S_2$.
+    4. The output of $S_1$ connects to the input of the Ammeter (A).
+    5. The output of $S_2$ connects to the input of the Ammeter (A). (Wait, they seem to connect to the *same* point before the Ammeter A).
+    **Correction based on visual inspection:** Heaters A and B are in parallel. $S_1$ is in series with Heater A. $S_2$ is in series with Heater B. Both output terminals (after $S_1$ and $S_2$) connect to a common point, which then leads through the Ammeter (A) back to the other side of the supply. Therefore, Ammeter A measures the **total current** drawn by the parallel combination."

@@ -1,0 +1,51 @@
+# General
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Node
+node_modules/
+dist/
+.next/
+out/
+build/
+.output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.env.*
+
+# Project Specific
+debug_output/
+processed/
+npm_cache/
+npm_prefix/
+
+# Large Artifacts & Local DBs
+2022248.zip
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+backend/data/*.pdf
+*.log

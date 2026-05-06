@@ -1,0 +1,53 @@
+name: Automated Quality Gate
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  evaluation-gate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          cd backend
+          pip install -r requirements.txt
+          pip install ragas datasets langchain_groq langchain_google_genai langgraph-checkpoint-sqlite aiosqlite
+
+      - name: Run Evaluation Suite (Normal)
+        env:
+          # Secrets are injected from GitHub Actions Secret Store
+          # No hardcoded credentials here
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          cd backend/agent
+          python run_eval.py
+
+      # This step is included to demonstrate the degradation testing explicitly for the lab assignment
+      - name: Run Evaluation Suite (Degraded Test)
+        if: always() # Run even if previous succeeds to demonstrate the failing gate
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DEGRADE_TEST: "true"
+        run: |
+          cd backend/agent
+          echo "Triggering intentional degradation..."
+          python run_eval.py || echo "Expected CI Failure Caught Successfully"

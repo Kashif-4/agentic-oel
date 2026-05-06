@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+PyMuPDF
+pillow
+numpy
+opencv-python
+supabase
+python-multipart
+scikit-learn
+matplotlib
+# jupyter/ipykernel removed for Docker efficiency
